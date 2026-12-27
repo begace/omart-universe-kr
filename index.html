@@ -1,0 +1,371 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OMART · 통합 상품 DB · 한국 식품</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#182639;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:anywhere}button,input,select{font:inherit;color:inherit;letter-spacing:inherit}button,input,select,.search{border:1px solid #d8dfe8;background:white;border-radius:9px;min-height:39px;padding:8px 13px;min-width:0}button,select{cursor:pointer}button{font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:6px}button:hover{background:#eef4fa;border-color:#a9bbc9}button:disabled{opacity:.43;cursor:default}button:focus-visible,input:focus,select:focus{outline:2px solid #2f7cf8;outline-offset:1px}input::placeholder{color:#8694a6}h1,h2,h3,p{margin:0}h1{font-size:26px;letter-spacing:-.045em}h2{font-size:18px;letter-spacing:-.04em}h3{font-size:15px}small,.small,.muted{color:#66768b;font-size:12px}.muted{font-size:13px}a{color:#195bc3;text-underline-offset:3px}header{background:#122239;color:white}.wrap{max-width:1490px;padding:0 clamp(14px,3vw,48px);margin:auto}.flex,.row,nav,.brand,.search{display:flex;align-items:center;gap:10px}.row{justify-content:space-between}.wrapline{flex-wrap:wrap}.grow{flex:1;min-width:0}.top{min-height:68px;gap:32px}.brand{font-size:21px;font-weight:850;letter-spacing:.02em;gap:9px}.brand span{display:grid;place-items:center;border-radius:10px;background:#3477ff;width:34px;height:34px}.brand small{font-size:11px;color:#afc0d8;font-weight:500;letter-spacing:0;border-left:1px solid #40516a;padding-left:10px}nav{gap:4px;align-self:stretch}nav button{border:none;background:transparent;border-radius:0;border-bottom:3px solid transparent;padding:4px 16px 1px;height:100%;color:#b8c5d8;white-space:nowrap}nav button.on,nav button:hover{color:white;border-color:#65a1ff;background:#ffffff08}nav b{padding:1px 6px;background:#366fe7;border-radius:6px;font-size:12px}.mode{font-size:12px;color:#d7e5fa;white-space:nowrap}.mode:before{content:"";display:inline-block;width:7px;height:7px;background:#57d6bb;border-radius:10px;margin-right:7px}.title{margin:26px 0 18px}.title p{margin-top:4px}.panel,.metric{background:white;border:1px solid #dee4ec;border-radius:14px;box-shadow:0 2px 3px #12223903}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}.metric{padding:15px 19px;display:flex;justify-content:space-between;text-align:left;gap:5px;font-weight:500}.metric strong{font-size:25px;letter-spacing:-1px;line-height:1.25;display:block;margin-top:4px}.metric small{display:block;font-size:13px;font-weight:600}.metric.on{border-color:#699cfa;box-shadow:0 0 0 1px #699cfa}.ico{display:grid;place-items:center;background:#edf3ff;color:#2466de;width:41px;height:41px;border-radius:12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(345px,32%);gap:18px;align-items:start}.primary,.primary:hover{background:#215fdb;border-color:#215fdb;color:white}.primary:hover{background:#124abf}.sub{background:#eef4ff;color:#205acd;border-color:transparent}.mini{padding:5px 9px;min-height:30px;font-size:12px}.plain{border:none;background:transparent;min-height:26px;padding:3px;color:#315786}.filters{padding:17px;display:flex;gap:9px;flex-wrap:wrap}.search{padding:0 12px;flex:1;min-width:190px;color:#72829a}.search input{color:#14263a;width:100%;border:none;padding:10px 0;outline:none}.search:focus-within{border-color:#215fdb}.hint{padding:0 18px 13px}.hint button{color:#365681;font-size:12px;background:#f3f6fa;border:none;min-height:26px;padding:4px 10px}.gridrow{display:grid;grid-template-columns:minmax(0,1fr) 112px 104px 78px;gap:8px;align-items:center;padding:11px 17px;border-top:1px solid #edf0f4}.head{background:#f7f9fc;color:#5b6b80;font-size:12px;font-weight:600;padding-block:10px}.item{cursor:pointer}.item:hover{background:#f8faff}.item.active{background:#eef5ff;box-shadow:inset 3px 0 #276bf2}.item .product{border:0;padding:0;text-align:left;background:none;justify-content:flex-start;gap:13px;width:100%;overflow:hidden}.product b,.product small,.ell{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.product small{margin-top:3px;font-weight:400}.pic{display:grid;place-items:center;background:white;border:1px solid #e9edf3;border-radius:9px;padding:4px;width:50px;height:50px;flex:none}.pic img{width:100%;height:100%;object-fit:contain;min-width:0;min-height:0;max-height:100%}.pic{grid-template:100%/100%}.pic.big{width:108px;height:118px;padding:8px}.tag{border-radius:6px;padding:3px 7px;font-size:12px;display:inline-block;font-weight:600;color:#53667d;background:#f0f3f8;white-space:nowrap}.blue{background:#e8f0ff;color:#235cce}.green{background:#e2f6ee;color:#13745a}.orange{background:#fff1db;color:#9c5407}.purple{background:#f2ecff;color:#7647bc}.code{font:12px/1.6 ui-monospace,monospace;color:#64758d;margin-top:3px}.pager{padding:15px 18px;border-top:1px solid #edf0f4}.detail{position:sticky;top:10px;padding:20px;min-width:0}.divider{height:1px;background:#e7ebf0;margin:16px 0}.block{margin-top:15px}.detail h2{line-height:1.4;margin:7px 0 4px}.detail .muted{font-size:12px}.facts{display:grid;grid-template-columns:86px 1fr;gap:7px 10px;font-size:13px;margin:14px 0}.facts span{color:#6e7a8c}.facts b{font-weight:550}.inset{background:#f5f7fb;border-radius:10px;padding:13px;margin-top:11px;font-size:13px}.inset h3{font-size:13px;margin-bottom:6px}.warn{background:#fff6e8;color:#844900}.price{font-size:19px;font-weight:700}.detail input,.edit input{width:100%;margin-top:5px}.detail label,.edit label{font-size:12px;font-weight:600;color:#57677d}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.qty{display:flex;align-items:center;border:1px solid #d9e1e9;border-radius:9px;max-width:132px;background:white}.qty button,.qty input{border:0;min-height:34px;width:34px;padding:5px;margin:0;text-align:center}.qty input{flex:1;width:42px;appearance:textfield}.qty input::-webkit-inner-spin-button{appearance:none}.qty button{font-size:17px}.full{width:100%}.empty{padding:52px 16px;text-align:center;color:#65778e}.edit{padding:22px}.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:15px;margin-top:16px}.compare .pic{width:100%;height:166px;border:none}.compare h2{margin:12px 0 4px}.sources{display:grid;grid-template-columns:1fr 1fr;gap:15px}.sources p{margin:9px 0;color:#53667b}.order{margin-top:18px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-size:13px}th{background:#f2f6fa;color:#56687f;white-space:nowrap}th,td{border-bottom:1px solid #e5eaf0;padding:12px 10px}td input{width:98px}.end{text-align:right}.space{margin-top:10px}footer{padding:22px 0 40px;color:#738094;font-size:12px}.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;color:#fff;background:#142640;padding:13px 22px;border-radius:12px;box-shadow:0 5px 25px #10244222;z-index:6;max-width:90vw}.hide,.mobile,#paper{display:none}
+@media(max-width:1120px){.gridrow{grid-template-columns:minmax(0,1fr) 92px 70px}.gridrow>:nth-child(3){display:none}.brand small{display:none}.top{gap:15px}.layout{grid-template-columns:minmax(0,1fr) 340px}.hint{gap:6px}.metric{padding:13px}.detail{padding:16px}}
+@media(max-width:910px){.top{flex-wrap:wrap;gap:5px;padding-top:12px}.brand small{display:block}nav{order:3;width:100%;height:48px;overflow:auto;justify-content:space-between}nav button{padding-inline:10px}.metrics{gap:8px}.ico{display:none}.layout{display:block}.detail{display:none}.detail.open{display:block;position:fixed;top:0;right:0;bottom:0;z-index:4;width:min(435px,100%);overflow:auto;box-shadow:0 0 0 100vw #10223966;border-radius:0}.mobile{display:inline-flex}.gridrow{grid-template-columns:minmax(0,1fr) 110px 95px 80px}.gridrow>:nth-child(3){display:block}.sources{grid-template-columns:1fr}}
+@media(max-width:640px){.metrics{grid-template-columns:1fr 1fr}.ico{display:grid;width:34px;height:34px}.metric strong{font-size:21px}.metric{padding:10px 13px}.metric small{font-size:12px}.title{margin:16px 0 13px;flex-wrap:wrap}.title p{font-size:12px}h1{font-size:22px}.filters{padding:12px}.search{flex-basis:100%}.filters select{flex:1}.hint{padding:0 12px 12px}.gridrow{grid-template-columns:minmax(0,1fr) 76px 60px;gap:6px;padding:11px 10px}.gridrow>:nth-child(3){display:none}.item .product{gap:6px;font-size:13px}.pic{width:37px;height:42px;padding:2px}.tag,.code,.mini,.product small{font-size:11px}.code{overflow-wrap:anywhere}.mini{padding:4px 6px}nav button{font-size:13px;padding-inline:5px}.edit{padding:15px}.brand{font-size:18px}.mode{font-size:11px}.pager{padding:10px}.pager .flex{gap:6px}.pager .muted{font-size:11px}}
+@media print{body{background:white;color:black}header,main,.toast{display:none!important}#paper{display:block}.sheet+.sheet{break-before:page}tr{break-inside:avoid}td,th{padding:9px;font-size:11px}.sheet h1{margin-bottom:15px}@page{margin:14mm;size:A4}}
+.top{gap:20px}nav button{padding-inline:13px}.dash{--sea:#047c6c;--pop:#2362df}.dash .title{margin-top:21px}.dash .metrics{grid-template-columns:repeat(5,minmax(0,1fr));gap:11px;margin:0 0 14px}.dash .metric{padding:15px 17px;align-items:stretch;display:block;position:relative;min-height:115px}.dash .metric span{display:block;font-size:12px;font-weight:450;color:#66768b}.dash .metric strong{font-size:29px;line-height:1.3;margin:5px 0 3px}.dash .metric.on{box-shadow:0 0 0 1px var(--pop);background:#f8fbff;color:#124cae}.dash .metric.on small{color:#1558cc}.dash .metric small:before{display:inline-block;content:"";width:8px;height:8px;margin-right:7px;border-radius:3px;background:var(--mc);vertical-align:1px}.dash .metric:after{position:absolute;content:'↗';top:12px;right:15px;color:#8796ae;font-size:16px}.dash .metric:last-child strong{font-size:22px;line-height:38px}.highlight{color:#185aca}.dBar{padding:19px 21px;display:grid;grid-template-columns: minmax(0,1.05fr) minmax(0,1fr);gap:28px;margin-bottom:15px}.dBar section+section{padding-left:28px;border-left:1px solid #e6eaf1}.strip{display:flex;overflow:hidden;border-radius:5px;background:#eff2f7;margin:14px 0 11px;height:14px;gap:2px}.strip i{display:block;min-width:2px}.lgnd button{background:none;border:0;min-height:22px;padding:0;color:#556780;font-size:12px;font-weight:500;line-height:1.45}.lgnd button:hover{text-decoration:underline}.lgnd button:before{content:"";background:var(--t);width:8px;height:8px;border-radius:2px;flex:none}.lgnd button b{color:#21334c;font-size:13px}.stripTitle{font-weight:650;font-size:15px}.dash .layout{grid-template-columns:minmax(0,1fr) minmax(328px,30%);gap:14px}.drow{display:grid;grid-template-columns:minmax(165px,1fr) 90px 81px 91px 75px;gap:8px;padding:10px 17px;border-top:1px solid #e8edf3;align-items:center;font-size:13px}.drow>div:not(:first-child){text-align:center}.drow .tag{font-size:11px}.drow .pic{width:43px;height:46px}.drow .product{font-size:14px;min-width:0}.drow .dashcode{font-size:11px;letter-spacing:.02em}.drow .product b{font-weight:620}.drow .product small{margin-top:1px}.ghost{color:#a2adbc}.dash .filters{padding:14px}.dash .hint{padding-inline:14px;gap:6px}.dash .detail{padding:18px}.dsource{padding:13px 0;border-top:1px solid #e6ebf1;margin-top:13px}.dsource p{margin:7px 0 3px;line-height:1.5}.dsource a{font-size:12px}.dsource:last-child{padding-bottom:0}.dash .pager input{width:65px;padding:4px;text-align:center;min-height:28px}.dash .hint .chosen{background:#245ccd;color:white}.dash dialog{width:min(680px,95%);max-height:88vh;border:0;border-radius:16px;padding:22px;color:#192b45;box-shadow:0 18px 100px #0b213543}.dash dialog::backdrop{background:#10264177}.dash dialog p{margin:10px 0}.dash dialog table{table-layout:fixed}.dash dialog td{padding:9px 5px}.dash dialog td:first-child{width:117px}.dash dialog td:last-child{width:62px}.dash .salebanner{margin-bottom:14px;padding:13px 17px}.saleGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.saleGrid input{width:100%}.dash a{cursor:pointer}.dash .inputfile{display:block;margin-top:15px;width:100%;font-size:13px}.dash .dashstatus{font-size:12px;padding-top:6px}
+@media(max-width:1180px){.drow{padding-inline:12px;grid-template-columns:minmax(128px,1fr) 62px 64px 68px 50px;gap:4px}.drow .product{gap:7px!important}.brand small{display:none}.metric:after{display:none}.dash .metric{padding-inline:13px}.dBar{gap:17px}.dBar section+section{padding-left:17px}.dBar .lgnd{gap:8px}.top{gap:10px}nav button{padding-inline:10px}}
+@media(max-width:970px){.dBar{display:block}.dBar section+section{padding:15px 0 0;margin-top:15px;border:0;border-top:1px solid #e7edf4}.dash .metrics{gap:7px}.dash .metric{padding:10px;min-height:103px}.dash .metric strong{font-size:25px}.dash .metric span{font-size:11px}.dash .metric small{font-size:12px}.drow{font-size:12px}.drow .product{font-size:13px}}
+@media(max-width:910px){.dash .layout{display:block}.dash .metric{min-height:90px}.dash .metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.dash .metric:nth-child(4){grid-column:span 2}.dash .metric:last-child strong{font-size:18px;line-height:32px}.dash .metric strong{margin:2px 0}}
+@media(max-width:625px){.dash .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.dash .metric:nth-child(4){grid-column:span 1}.dash .metric:last-child{grid-column:span 2;min-height:43px;display:flex;align-items:center;gap:6px;padding-block:7px}.dash .metric:last-child strong{font-size:15px;margin:0}.dash .metric:last-child span{max-width:130px}.dBar{padding:13px}.drow{grid-template-columns:minmax(0,1fr) 44px 47px 48px;gap:3px;padding:9px}.drow>:nth-child(5){display:none}.drow .tag{font-size:10px;padding:3px 4px}.drow .pic{width:34px;height:38px}.drow .product small{font-size:10px}.dash .hint span{max-width:100%}.dash .filters select{width:48%;font-size:12px;padding:7px}.dash .title{margin-top:14px}.dash .pager input{width:50px}.dash .detail{padding-bottom:44px}.stripTitle{font-size:13px}.dash .dBar .muted{font-size:11px}.dash .detail .dsource{padding-block:9px}.dash .title h1{font-size:21px}.dash .title .flex{gap:6px}nav{justify-content:flex-start}nav button{padding-inline:7px}.saleGrid{grid-template-columns:1fr}}
+.arcCards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}.arcCard{display:grid;justify-content:start;text-align:left;padding:14px 20px;gap:2px;border-radius:13px}.arcCard strong{font-size:24px;letter-spacing:-.04em}.arcCard.on{color:white;background:#1b395e;border-color:#1b395e}.arcCard.on small{color:#cddff4}.arcCard small{font-size:12px}.arcRow{display:grid;grid-template-columns:minmax(230px,1.35fr) minmax(200px,.95fr) minmax(175px,1fr) minmax(160px,0.7fr);gap:18px;padding:14px 18px;align-items:center;border-top:1px solid #e4eaf2;font-size:13px}.arcRow b{font-size:14px}.arcRow small{display:block;font:12px/1.55 -apple-system,BlinkMacSystemFont,sans-serif;color:#607086;margin-top:4px}.arcRow .code{margin:0;color:#3d5371}.arcRow:not(.head):hover{background:#f9fbfe}.arcRow .flex{gap:5px}.refCard{margin-block:12px;padding:12px;background:#f6f9fd;border:1px solid #e5ebf5;border-radius:10px}.refCard .prNo{border-top:1px solid #e0e7f1;margin-top:10px;padding-top:8px}.dash .metrics .metric:not(:last-child) strong{font-variant-numeric:tabular-nums;letter-spacing:-.045em}.dash .metrics .metric small{font-weight:600}.dash .metric:nth-child(1) strong{color:#6544ae}.dash .metric:nth-child(2) strong{color:#086e77}.dash .metric:hover,.arcCard:not(.on):hover{border-color:#5486d6}.dash .filters select{max-width:215px}.dash .layout .drow .tag{max-width:100%;white-space:nowrap}.dash .small{line-height:1.65}.dash .salebanner .flex{flex-wrap:wrap}.dash .metric .tag{display:inline-block}.dash .dBar section{min-width:0}.dash .dBar .row{flex-wrap:wrap}.dash .dBar .lgnd{gap:14px}.dash .dBar .strip{gap:0}.dash .filters .search{min-width:min(100%,180px)}.dash .filters .search input{width:100%}.dash .metric.on{box-shadow:0 0 0 1px #3962a9}.arcRow.head{font-weight:600}.dash .detail .refCard p{font-size:14px}nav{min-width:0}nav button{padding-inline:10px}
+@media(max-width:1100px){.dash .layout{grid-template-columns:minmax(0,1fr) 296px}.dash .title{flex-wrap:wrap}.arcRow{grid-template-columns:minmax(200px,1fr) 174px minmax(150px,1fr) 155px;gap:9px}.dash .dBar .lgnd{gap:8px}.dash .metric:after{display:none}}
+@media(max-width:850px){.arcCards{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.arcCard{padding:10px 12px;font-size:13px}.arcCard strong{font-size:20px}.arcRow{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.arcRow.head{display:none}.arcRow .code{font-size:11px}.arcRow .flex{justify-content:flex-start}.archive .filters select{width:auto;max-width:100%}.arcRow .mini{padding-inline:6px}.dash .title>.flex{gap:6px}.dash .drow .tag{font-size:10px}.dash .metrics .metric strong{font-size:22px}}
+@media(max-width:625px){.arcRow{padding:12px}.dash .filters .search{min-width:100%}.dash .drow .tag{font-size:10px;padding-inline:3px}.dash .metric span{font-size:11px}.dash .dBar .lgnd{gap:8px}.archive .arcCard b{font-size:12px}.archive .arcCard small{font-size:11px}.dash .filters select{min-width:0}.dash .title .flex{flex-wrap:wrap}.top nav{overflow-x:auto}.dash .filters{gap:6px}}
+</style></head><body>
+<header><div class="wrap row top"><div class="brand"><span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M8 4l9 5"/></svg></span>OMART<small>구매관리</small></div><nav id="nav"></nav><div class="mode" id="mode">로컬 데모</div></div></header>
+<main class="wrap"><div id="main"></div><footer class="row wrapline"><span>OMART · 발주 데스크 &nbsp; / &nbsp; 2026.12 견본 &nbsp; · &nbsp; 실제 발송 및 POS 변경 없음</span><button class="plain" onclick="go(3)">데이터 출처 및 저장 안내 ↗</button></footer></main><div id="paper"></div><div class="toast hide" id="toast"></div>
+<script src="data.js"></script><script>
+'use strict'
+const {rows:R,pos:P,pub:U,imgs:I}=DATA, B=Object.fromEntries(R.map(r=>[r.id,r])), names=['왕','장터'],vendors=['Wang Globalnet','Chang-Tuh'], $=id=>document.getElementById(id),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),num=n=>Number(n).toLocaleString('en-US'),usd=n=>'$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),tag=(s,c='')=>'<span class="tag '+c+'">'+e(s)+'</span>',pos=r=>P[r.pos[0]],name=r=>r.ko||r.en,KEY='omart:universe:kr:1', pair=['w68-0-3','c4-0-1']
+let s={cost:{},es:{},cart:{},confirm:{},compare:[]},tab=0,q='',vendor='',filter='',page=0,selected=R[0].id,limit=10,shown=[],timer,stored=true
+try{Object.assign(s,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{stored=false}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(s));stored=true}catch{stored=false}nav()}
+function toast(m){$('toast').textContent=m;$('toast').classList.remove('hide');clearTimeout(timer);timer=setTimeout(()=>$('toast').classList.add('hide'),2400)}
+const glyphs=['M3 7l9-5 9 5v10l-9 5-9-5z M3 7l9 5 9-5 M12 12v10','M9 15l6-6 M7 10l-2 2a5 5 0 007 7l2-2 M17 14l2-2a5 5 0 00-7-7l-2 2','M2 12h20 M12 2a10 10 0 100 20 10 10 0 000-20 M12 2q-9 10 0 20 9-10 0-20','M12 3L2 21h20L12 3z M12 10v4 M12 17v.3','M10 3a7 7 0 100 14 7 7 0 000-14 M15 15l6 6','M12 3v12m-5-5 5 5 5-5M4 15v6h16v-6']
+const icon=(i,size=21)=>'<svg width="'+size+'" height="'+size+'" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="'+glyphs[i]+'"/></svg>',btn=(text,fn,cl='',dis=false)=>'<button class="'+cl+'" onclick="'+e(fn)+'" '+(dis?'disabled':'')+'>'+text+'</button>',pic=(r,big=false)=>'<div class="pic '+(big?'big':'')+'">'+(I[r.id]?'<img alt="'+e(name(r))+'" src="data:image/webp;base64,'+I[r.id]+'">':icon(0))+'</div>',title=(t,p,b='')=>'<div class="title row"><div><h1>'+t+'</h1><p class="muted">'+p+'</p></div>'+b+'</div>',bad=r=>!!r.dup.length,cart=()=>Object.keys(s.cart).filter(id=>s.cart[id]&&B[id]),amt=()=>cart().reduce((n,id)=>n+s.cart[id],0),spanish=r=>s.es[r.id]??r.es,zero=r=>r.tent&&r.pos.length,price=id=>s.cost[id]||null
+function nav(){$('nav').innerHTML=btn('통합 DB','go(4)',tab===4?'on':'')+btn('공개 원본','go(5)',tab===5?'on':'')+['카탈로그','공급처 비교'+(s.compare.length?' <b>'+s.compare.length+'</b>':''),'발주서 <b>'+cart().length+'</b>','데이터 출처'].map((t,i)=>btn(t,'go('+i+')',tab===i?'on':'')).join('');$('mode').textContent=stored?'로컬 데모':'임시 세션 · 저장 불가'}
+function go(i){tab=i;nav();[catalog,compare,orders,sources,database,archive][i]();window.scrollTo(0,0)}
+function searchKey(t){return String(t).normalize('NFKD').replace(/[\u0300-\u036f\s.\-_()#]/g,'').toLowerCase()}
+const keys=Object.fromEntries(R.map(r=>[r.id,searchKey([r.om,r.sku,r.ko,r.en,r.bc,r.gtin,pos(r)?.name,U[r.pub]?.name,vendors[r.v],names[r.v]].join('|'))]))
+const filters={'':'전체 상태',pos:'POS 연결 후보',pub:'공개 DB 일치',dup:'바코드 중복',tent:'앞자리 0 보정 후보',missing:'바코드 미확인',ok:'대조 승인',cost:'매입가 입력됨',blank:'매입가 미입력',es:'스페인어 있음'}
+function matches(r,f){switch(f){case'pos':return !!r.pos.length;case'pub':return offerGroup.get(r.id)?.F;case'dup':return bad(r);case'tent':return !!zero(r);case'missing':return !r.gtin;case'ok':return !!s.confirm[r.id];case'cost':return !!price(r.id);case'blank':return !price(r.id);case'es':return !!spanish(r);default:return true}}
+function catalog(){
+ $('main').innerHTML=title('상품 대조','공급업체의 품번을 기준으로 카탈로그와 오마트 POS 기록을 함께 확인합니다.',btn(icon(5,16)+' 검색 결과 CSV','exportRows()','mini'))+
+ '<div class="metrics">'+['','pos','pub','dup'].map((f,i)=>'<button class="metric '+(filter===f&&!vendor&&!q?'on':'')+'" onclick="reset(\''+f+'\')"><div><small>'+['공급업체별 품목','POS 연결 후보','공개 DB 일치','바코드 중복 검수'][i]+'</small><strong>'+num(R.filter(r=>matches(r,f)).length)+'</strong></div><span class="ico '+['','green','purple','orange'][i]+'">'+icon(i)+'</span></button>').join('')+'</div>'+
+ '<div class="layout"><section class="panel"><div class="filters"><label class="search">'+icon(4,19)+'<input type="search" value="'+e(q)+'" placeholder="상품명, 품번, 바코드, POS 명칭 검색" oninput="q=this.value;page=0;list()" aria-label="상품 검색"></label><select aria-label="공급업체" id="vendor" onchange="vendor=this.value;page=0;list()"><option value="">전체 업체</option><option value="0">왕</option><option value="1">장터</option></select><select aria-label="대조 상태" id="filter" onchange="filter=this.value;page=0;list()">'+Object.keys(filters).map(k=>'<option value="'+k+'">'+filters[k]+'</option>').join('')+'</select></div>'+
+ '<div class="flex hint wrapline"><small>빠른 조회</small>'+[['꼬북칩','꼬북칩'],['불닭','불닭'],['갈색설탕','갈색설탕'],['중복 사례','8802373119967']].map(([l,a])=>btn(l,"reset('','"+a+"')")).join('')+btn('초기화','reset()','plain')+'</div><div id="list"></div></section><aside class="panel detail" id="detail"></aside></div>'
+ $('filter').value=filter;$('vendor').value=vendor;list()
+}
+function reset(f='',t=''){q=t;vendor='';filter=f;page=0;go(0)}
+function status(r){return bad(r)?tag('중복 검수','orange'):s.confirm[r.id]?tag('승인','green'):zero(r)?tag('0 보정','orange'):pos(r)?tag('POS 후보','green'):r.gtin?tag('미연결'):tag('번호 확인','orange')}
+function list(){
+ const terms=q.trim().split(/\s+/).map(searchKey)
+ shown=R.filter(r=>(vendor===''||r.v===+vendor)&&matches(r,filter)&&terms.every(t=>keys[r.id].includes(t)||searchKey(spanish(r)).includes(t)))
+ const last=Math.max(0,Math.ceil(shown.length/limit)-1);page=Math.min(last,page)
+ const group=shown.slice(page*limit,page*limit+limit);if(!group.some(r=>r.id===selected))selected=group[0]?.id
+ $('list').innerHTML='<div class="gridrow head"><span>상품명 · 규격</span><span>업체 / 품번</span><span>POS 판매가</span><span>상태</span></div>'+group.map(r=>'<div class="gridrow item '+(r.id===selected?'active':'')+'" onclick="selectRow(\''+r.id+'\')"><button class="product">'+pic(r)+'<div class="grow"><b>'+e(name(r))+'</b><small>'+e(r.spec)+' · 입수 '+e(r.pack||'미상')+(offerGroup.get(r.id)?.F?' · 공개 DB':'')+'</small></div></button><div>'+tag(names[r.v],r.v?'purple':'blue')+'<div class="code">'+e(r.sku)+'</div></div><div>'+(pos(r)?'<b>MX$ '+e(pos(r).price)+'</b>':'<small>—</small>')+'</div><div>'+status(r)+'</div></div>').join('')+(!group.length?'<div class="empty">일치하는 상품이 없습니다. '+btn('전체 보기','reset()','mini')+'</div>':'')+'<div class="row pager"><span class="muted">총 '+num(shown.length)+'개</span><div class="flex">'+btn('이전','changePage(-1)','mini',!page)+'<span>'+num(page+1)+' / '+num(last+1)+'</span>'+btn('다음','changePage(1)','mini',page===last)+'</div></div>'
+ document.querySelectorAll('.metric').forEach((el,i)=>el.classList.toggle('on',filter===['','pos','pub','dup'][i]&&!vendor&&!q));detail()
+}
+function changePage(n){page+=n;list();document.querySelector('.filters').scrollIntoView({block:'start'})}
+function selectRow(id){selected=id;list();$('detail').classList.add('open');$('detail').scrollTop=0}
+function openRow(id){filter=vendor=q='';page=Math.floor(R.findIndex(r=>r.id===id)/limit);selected=id;go(0);selectRow(id)}
+function fact(a,b){return '<span>'+a+'</span><b>'+e(b||'—')+'</b>'}
+function detText(r){return '<div class="facts">'+fact('공급업체',vendors[r.v]+'  /  '+r.sku)+fact('규격 · 입수',(r.spec||'미상')+'  ·  '+(r.pack||'미상')+' / BOX')+fact('바코드',r.bc)+fact('원본 위치',r.pages.join(', ')+'쪽')+'</div>'}
+function costField(r){return '<label>박스 매입가 · USD<input aria-label="'+e(name(r))+' 매입가" type="number" inputmode="decimal" step=".01" min=".01" placeholder="미입력" value="'+(price(r.id)||'')+'" onchange="setCost(\''+r.id+'\',this)"></label>'}
+function detail(){
+ const r=B[selected];if(!r){$('detail').innerHTML='<div class="empty">상품을 선택해 주세요.</div>';return}
+ const id=r.id,p=pos(r),u=U[r.pub],inCompare=s.compare.includes(id)
+ $('detail').innerHTML='<div class="row"><h3>상품 상세</h3><div class="flex">'+tag(r.om)+btn('닫기',"$('detail').classList.remove('open')",'mobile mini')+'</div></div><div class="flex block">'+pic(r,true)+'<div class="grow">'+status(r)+'<h2>'+e(name(r))+'</h2><div class="muted">'+e(r.en)+'</div></div></div>'+detText(r)+
+ (bad(r)?'<div class="inset warn"><b>같은 바코드를 쓰는 다른 품번</b><p>자동 병합을 보류했습니다. 비교 후 개별 품번으로 발주하세요.</p>'+r.dup.map(x=>btn(e(name(B[x]))+' ↗',"openRow('"+x+"')",'plain')).join('')+btn('나란히 비교',"compareSet(['"+id+"','"+r.dup[0]+"'])",'mini')+'</div>':'')+
+ (r.tent?'<div class="inset warn">11자리 번호의 앞에 0을 보완한 후보입니다. 원본과 대조하세요.</div>':!r.gtin?'<div class="inset warn">유효한 표준 바코드를 확인하지 못했습니다. 업체 품번으로 구분합니다.</div>':'')+
+ '<div class="inset"><div class="row"><h3>POS 시험 자료</h3><small>2026.10.28</small></div>'+(p?'<div class="row"><div class="grow">'+e(p.name)+'<div class="code">'+e(p.code)+'</div></div><div><small>당시 판매가</small><div class="price">MX$ '+e(p.price)+'</div></div></div><small>바코드 대조 결과입니다. 판매 단위는 확인이 필요합니다.</small>':'<small>연결된 POS 상품 없음</small>')+'</div>'+
+ refIntro(r)+
+ '<div class="block"><label>스페인어 검색명 · '+(s.es[id]!==undefined?'직접 입력':'견본 번역')+'<input value="'+e(spanish(r))+'" placeholder="스페인어 이름 추가" maxlength="170" onchange="s.es[selected]=this.value.trim();save()"></label></div><div class="block">'+costField(r)+'</div><div class="row block">'+btn(inCompare?'비교 제외':'＋ 비교 담기',"toggleCompare('"+id+"')",'sub grow')+btn(s.confirm[id]?'승인 취소':'대조 승인',"approve('"+id+"')",'grow',bad(r))+'</div><div class="divider"></div><div class="row"><div class="qty"><button onclick="step(-1)">−</button><input type="number" id="amount" min="1" max="9999" value="1" aria-label="박스 수량"><button onclick="step(1)">＋</button></div>'+btn('발주 담기'+(s.cart[id]?' · '+s.cart[id]+'박스 담김':''),"add('"+id+"',+$('amount').value)",'grow primary')+'</div>'
+}
+function step(d){$('amount').value=Math.max(1,Math.min(9999,(+$('amount').value||1)+d))}
+function approve(id){if(bad(B[id]))return;s.confirm[id]=!s.confirm[id];save();list();toast(s.confirm[id]?'로컬에서 승인했습니다.':'승인을 취소했습니다.')}
+function setCost(id,el){const n=Number(el.value);if(el.value===''&&!el.validity.badInput)delete s.cost[id];else if(!(n>0&&n<=1e8)||el.validity.badInput||el.validity.stepMismatch){el.value=price(id)||'';return toast('양수 금액을 소수점 둘째 자리까지 입력하세요.')}else s.cost[id]=n;save();if(tab===1)recalc();if(tab===2)calcOrder()}
+function toggleCompare(id){if(s.compare.includes(id))s.compare=s.compare.filter(x=>x!==id);else if(s.compare.length<4)s.compare.push(id);else return toast('최대 네 품목까지 비교할 수 있습니다.');save();if(tab===0)detail();else compare()}
+function compareSet(ids){s.compare=ids;save();go(1)}
+function add(id,n=1){if(!Number.isInteger(n)||n<1||n+(s.cart[id]||0)>9999)return toast('총 1~9,999박스까지 담을 수 있습니다.');s.cart[id]=(s.cart[id]||0)+n;save();if(tab===0)detail();toast(names[B[id].v]+' · '+n+'박스를 발주서에 담았습니다.')}
+function compare(){
+ const a=s.compare.map(id=>B[id])
+ $('main').innerHTML=title('공급처 비교','상품 상세에서 최대 4개까지 골라 규격과 매입가를 비교합니다.',btn('상품 찾기','go(0)','sub'))+
+ '<div class="panel edit row wrapline"><b>비교 예시</b><div class="flex wrapline">'+btn('갈색설탕 1kg · 대체품','compareSet(pair)','mini')+btn('생강차와 전병 · 바코드 중복',"compareSet(['c9-1-0','c15-2-0'])",'mini')+btn('비우기','compareSet([])','mini',!a.length)+'</div></div>'+
+ (!a.length?'<div class="panel empty block">위 예시를 선택하거나 상품 상세에서 ‘비교 담기’를 눌러 주세요.</div>':'<div class="compare">'+a.map(r=>'<section class="panel edit"><div class="row">'+tag(vendors[r.v],r.v?'purple':'blue')+btn('제외',"toggleCompare('"+r.id+"')",'plain')+'</div>'+pic(r,true)+'<h2>'+e(name(r))+'</h2><p class="muted">'+e(r.en)+'</p>'+detText(r)+costField(r)+'<div class="inset" id="calc'+r.id+'"></div><div class="flex block">'+btn('상세',"openRow('"+r.id+"')",'grow')+btn('1박스 담기',"add('"+r.id+"')",'primary grow')+'</div></section>').join('')+'</div><div id="analysis" class="panel edit block"></div>')
+ if(a.length)recalc()
+}
+function recalc(){
+ const a=s.compare.map(id=>B[id]),same=a.length===2&&pair.every(id=>s.compare.includes(id))
+ const units=a.map(r=>{
+ const n=/^\d+$/.test(r.pack)?Number(r.pack):0,unit=price(r.id)&&n?price(r.id)/n:null
+ $('calc'+r.id).innerHTML='<small>입수 1개당 매입가 · USD</small><div class="price">'+(unit?usd(unit):'—')+'</div>'+(!n?'<small>복합 포장은 환산 제외</small>':'')
+ return unit})
+ let t=same?'두 브랜드의 1kg 설탕입니다. 포장당 중량이 같아 개당 매입가를 비교할 수 있습니다.':a.some(r=>r.dup.some(x=>s.compare.includes(x)))?'바코드가 같아도 품번과 내용물이 다를 수 있습니다. 이 상품들은 개별 품목으로 유지합니다.':'품목과 규격이 다른 경우 입수당 단가만으로 가격 우위를 판단하지 마세요.'
+ if(same&&units.every(Boolean)){
+ let i=units[0]<units[1]?0:1;t+=' '+(units[0]===units[1]?'두 제품의 개당 매입가가 같습니다.':names[a[i].v]+' 상품이 1kg당 USD '+usd(Math.abs(units[0]-units[1]))+' 저렴합니다.')
+ }
+ $('analysis').innerHTML='<h3>비교 안내</h3><p class="space">'+t+'</p><p class="small space">다른 브랜드를 동일 상품으로 합치지 않습니다. 매입가는 직접 입력한 달러 기준이며 운송비와 세금은 제외합니다.</p>'
+}
+function qty(id){return '<div class="qty"><button onclick="setQty(\''+id+'\',s.cart[\''+id+'\']-1)" '+(s.cart[id]===1?'disabled':'')+'>−</button><input type="number" min="1" max="9999" aria-label="주문 수량" value="'+s.cart[id]+'" onchange="setQty(\''+id+'\',+this.value)"><button onclick="setQty(\''+id+'\',s.cart[\''+id+'\']+1)">＋</button></div>'}
+function setQty(id,n){if(n===0)delete s.cart[id];else if(n>0&&n<=9999&&Number.isInteger(n))s.cart[id]=n;else toast('수량은 1~9,999 사이의 정수로 입력하세요.');save();orders()}
+function total(ids){const missing=ids.filter(id=>!price(id)).length;return missing?'단가 미입력 '+missing+'건 · 합계 보류':'USD '+usd(ids.reduce((t,id)=>t+Math.round(price(id)*100)*s.cart[id],0)/100)}
+function group(v){return cart().filter(id=>B[id].v===v)}
+function table(v,print=false){
+ const ids=group(v);if(!ids.length)return ''
+ return '<section class="'+(print?'sheet':'panel edit order')+'">'+(print?'<h1>OMART / Purchase Order · DRAFT</h1><p>'+e(new Date().toLocaleDateString('sv-SE'))+' · 견본 / Not submitted</p>':'')+'<div class="row wrapline"><h2>'+vendors[v]+'</h2>'+tag(ids.length+'품목 · '+ids.reduce((t,id)=>t+s.cart[id],0)+'박스','blue')+'</div><div class="scroll space"><table><thead><tr><th>SKU</th><th>품명 / Product</th><th>규격 · 입수</th><th>BOX</th><th>USD / BOX</th><th>USD</th>'+(print?'':'<th></th>')+'</tr></thead><tbody>'+ids.map(id=>{
+ const r=B[id];return '<tr><td>'+e(r.sku)+'</td><td><b>'+e(name(r))+'</b><div class="small">'+e(r.en)+'</div>'+(bad(r)?tag('중복 번호 확인','orange'):'')+'</td><td>'+e(r.spec)+'<br>× '+e(r.pack||'?')+'</td><td>'+(print?s.cart[id]:qty(id))+'</td><td>'+(print?price(id)?usd(price(id)):'—':costField(r).match(/<input[^>]+>/)[0])+'</td><td id="line'+id+'">'+(price(id)?usd(price(id)*s.cart[id]):'—')+'</td>'+(print?'':'<td>'+btn('삭제',"setQty('"+id+"',0)",'plain')+'</td>')+'</tr>'}).join('')+'</tbody></table></div><h3 class="end block" id="total'+v+'">'+total(ids)+'</h3></section>'
+}
+function calcOrder(){for(const id of cart())$('line'+id).textContent=price(id)?usd(price(id)*s.cart[id]):'—';for(const v of [0,1])if(group(v).length)$('total'+v).textContent=total(group(v))}
+function orders(){
+ $('main').innerHTML=title('발주서','업체별 '+[0,1].filter(v=>group(v).length).length+'건 · '+cart().length+'품목 · 총 '+num(amt())+'박스','<div class="flex wrapline">'+btn('품목 추가','go(0)')+btn('CSV 저장','exportOrder()','',!cart().length)+btn('인쇄 / PDF 저장','printOrder()','primary',!cart().length)+'</div>')+
+ (cart().length?'<div class="inset warn">견본 발주서입니다. 입력하지 않은 매입가는 공란으로 두며 실제 주문을 전송하지 않습니다.</div>'+table(0)+table(1)+'<div class="end block">'+btn('발주 비우기',"if(confirm('발주 품목을 전부 지울까요?')){s.cart={};save();orders()}",'mini')+'</div>':'<div class="panel empty"><h2>담긴 상품이 없습니다.</h2><div class="block">'+btn('카탈로그 보기','go(0)','primary')+'</div></div>')
+}
+function printOrder(){$('paper').innerHTML=table(0,true)+table(1,true);window.print();$('paper').innerHTML=''}
+function csv(file,arr){
+ const data='\ufeff'+arr.map(line=>line.map(val=>{let x=String(val??'');if(/^\s*[=+@-]/.test(x))x="'"+x;return '"'+x.replaceAll('"','""')+'"'}).join(',')).join('\r\n')
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/csv;charset=utf-8'}));a.download=file+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+}
+function exportRows(){csv('OMART-Catalog',[['내부ID','공급업체','품번','카탈로그 한글명','카탈로그 영문명','스페인어 초안','규격','입수','원문 바코드','POS 코드 후보','POS 명칭','시험 판매가 MXN','박스 매입가 USD','출처 쪽','바코드 검수','승인','공개 DB (식약처 및 Open Food Facts · ODbL)','링크'],...shown.map(r=>[r.om,vendors[r.v],r.sku,r.ko,r.en,spanish(r),r.spec,r.pack,r.bc,pos(r)?.code,pos(r)?.name,pos(r)?.price,price(r.id),r.pages.join('/'),bad(r)?'중복':r.tent?'0 보정':r.gtin?'형식 정상':'미확인',s.confirm[r.id]?'Y':'N',offerGroup.get(r.id)?.ref.map(v=>v[2]).join(' / '),offerGroup.get(r.id)?.ref.map(externalLink).join(' ')])])}
+function exportOrder(){csv('OMART-Order-Draft',[['공급업체','품번','품명','영문명','규격','입수','발주 박스','박스 매입 USD','소계 USD','검수'],...[...group(0),...group(1)].map(id=>{const r=B[id];return [vendors[r.v],r.sku,r.ko,r.en,r.spec,r.pack,s.cart[id],price(id),price(id)?(price(id)*s.cart[id]).toFixed(2):'',bad(r)?'중복 바코드':'']})])}
+function sources(){
+ $('main').innerHTML=title('데이터 출처','외부 서버에 접속하지 않는 시연용 사본입니다. 공개 DB의 원문 링크만 인터넷이 필요합니다.')+'<div class="sources">'+[
+ ['01 &nbsp; Wang Globalnet','Wang Globalnet Product list 0824_.pdf · 248쪽','2,637개 품번 칸 중 이름 없는 4칸을 제외하고 반복된 업체 품번을 묶어 2,542개를 표시합니다. 이미지와 규격은 해당 페이지에서 추출했습니다. 일부 규격은 원본 표에서 잘려 있습니다.'],
+ ['02 &nbsp; Chang-Tuh','Changtuh_No_Price.pdf · 45쪽','305개 품번 중 256개는 바코드 이미지를 해독했습니다. 인쇄된 번호를 포함한 300개가 체크 숫자 검사를 통과했고 5개는 미확인입니다.'],
+ ['03 &nbsp; 오마트 POS 시험 자료','published-catalog.csv · 2026.10.28 · 2,559개','304개 품번은 표준 바코드 기준으로, 147개는 11자리 앞에 0을 붙여 후보로 연결했습니다. 451개 후보에 대응하는 POS 코드는 448개입니다. 같은 코드여도 판매 단위와 상품명은 확인하세요. 시험 판매가(MXN)는 매입가(USD)와 별개입니다. 재고는 알 수 없습니다.'],
+ ['04 &nbsp; FoodDB 이전 견본','<a target="_blank" rel="noopener" href="https://world.openfoodfacts.org/">Open Food Facts</a> via <a target="_blank" rel="noopener" href="https://nutrifoodindex.com/">FoodDB</a> · <a target="_blank" rel="noopener" href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>','공개 상품 17개의 바코드와 명칭을 대조했습니다. 제조사의 공식 명칭과 다를 수 있습니다. 상품 상세에서 각 출처를 열 수 있습니다. 스페인어는 일부 품목에만 넣은 시연용 번역입니다.'],
+ ['05 &nbsp; 식품안전나라','식품의약품안전처 · <a href="https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I1250" target="_blank" rel="noopener">I1250</a> 1,092,824행 · <a href="https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=C005" target="_blank" rel="noopener">C005</a> 259,904행 · <a href="https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I2570" target="_blank" rel="noopener">I2570</a> 53,246행','사용자 제공 압축 CSV 세 건에서 전체 행을 가져왔습니다. 제조보고는 보고번호로, 카탈로그·POS는 바코드로 연결합니다. 바코드 자료에만 있는 보고번호도 있습니다. 생산 중단 이력과 복수 보고번호를 검수하세요.'],
+ ['06 &nbsp; Open Food Facts','<a href="https://world.openfoodfacts.org/data" target="_blank" rel="noopener">food.parquet</a> · 4,881,049행 검토 · 35,480행 수록','한국·멕시코 판매국, 한국 관련 제조지·원산지 태그, 한국어명·한글 포함, 880 접두어 및 카탈로그·POS 코드 후보의 합집합입니다. 접두어로 제조국을 판단하지 않습니다. Open Food Facts · ODbL 1.0 · DbCL 1.0.'],
+ ['07 &nbsp; 기존 멕시코 바코드 자료','<a href="https://github.com/Minepacman/codigos-barras-mx" target="_blank" rel="noopener">Minepacman / codigos-barras-mx</a> · 24,212행','OFF-MX와 FoodDB는 최신 OFF 발췌본과 중복될 수 있습니다. Contiene información de Open Food Facts, disponible bajo la Open Database License (ODbL). ODbL 1.0 · DbCL 1.0.'],
+ ['08 &nbsp; 관세청','<a href="https://unipass.customs.go.kr/clip/" target="_blank" rel="noopener">UNI-PASS</a> · 한국 2026년 HSK 105개','면류, 소스류 등 10개 호의 10자리 세번을 발췌했습니다. 상품과 세번을 별도로 집계합니다.'],
+ ['09 &nbsp; 대조 기준','공개 자료에 유효 바코드 268,279개 · 카탈로그와 POS의 대조 키 4,947개','통합 DB에서는 카탈로그 또는 POS에 있는 상품만 표시합니다. 두 자료의 대조 키는 2,836개와 2,559개로 이 중 448개가 겹칩니다. 334개는 공개 바코드와도 일치합니다. 원본별 전체 목록은 공개 원본에서 검색하세요. 판매 집계에는 거래일, 코드, 순수량이 필요합니다.'],
+ ['10 &nbsp; 검수 기준','왕과 장터 사이 유효 바코드 일치 0건','원문의 공백과 하이픈을 정리하고 체크 숫자를 검사했습니다. 여러 품번이 같은 바코드를 쓰는 경우 자동으로 병합하지 않습니다. 대조 승인은 내부 검토 표시이며 발주를 전송하지 않습니다.'],
+ ['11 &nbsp; 로컬 저장','매입가 · 스페인어 · 승인 · 비교 · 발주 목록','이 브라우저의 로컬 저장소에 입력 즉시 또는 입력란에서 나갈 때 저장합니다. 파일을 옮기거나 브라우저를 바꾸면 유지되지 않을 수 있습니다. 저장이 제한되면 현재 세션에서만 작동합니다. 원본 DB와 동기화되지 않습니다.']
+ ].map(a=>'<section class="panel edit"><h2>'+a[0]+'</h2><p><b>'+a[1]+'</b></p><p>'+a[2]+'</p></section>').join('')+'</div><div class="row block wrapline">'+btn('카탈로그 공개 자료 대조',"reset('pub')",'sub')+btn('입력한 시연 데이터 초기화',"if(confirm('직접 입력한 단가, 번역, 승인, 비교와 발주 내용을 모두 지울까요?')){s={cost:{},es:{},cart:{},confirm:{},compare:[]};save();reset()}",'mini')+'</div>'
+}
+document.addEventListener('keydown',evt=>{if(evt.key==='Escape')$('detail')?.classList.remove('open')})
+const [groups,foods,hsk,origins]=MAINDB,srcNames=['OFF-MX 이전 자료','식약처 C005','식약처 I2570','FoodDB','Open Food Facts'],slabels={std:'표준 번호',conflict:'중복 검수',pad:'0 보정',local:'내부 키'}
+const master=groups.map(([k,a,b,c,t],i)=>{
+ const cat=a.map(v=>B[v]),ps=b.map(x=>P[x]),ref=c.map(v=>foods[v])
+ const title=cat[0]?.ko||cat[0]?.en||ps[0]?.name||ref[0]?.[2],bc=cat[0]?.bc||ps[0]?.code||ref[0]?.[1]||cat[0].sku
+ const hay=searchKey([k,...cat.map(x=>keys[x.id]),...ps.map(x=>x.name+'|'+x.code),...ref.map(x=>x.slice(1,6).concat(x.slice(8,16)).join('|'))].join('|'))
+ return {i,k,cat,ps,ref,t,title,bc,hay,C:a.length>0,P:b.length>0,F:c.length>0,K:ref.some(v=>v[0]===1||v[0]===2),O:ref.some(v=>v[0]===4),nr:new Set(ref.map(v=>v[8]).filter(Boolean)).size,reported:ref.some(v=>v[17])}
+})
+const sorted=master.slice().sort((a,b)=>rank(b)-rank(a))
+function rank(x){return (x.C&&x.P&&x.K&&x.O&&x.nr===1&&x.reported&&x.t==='std'?200:0)+(x.C&&x.P&&x.K?40:0)+Number(x.F)*1+Number(x.P)*2+Number(x.C)*3+(x.F&&x.P&&x.C?10:0)}
+const ds={f:'all',q:'',p:0,src:'',i:-1,per:12},df={all:'카탈로그 또는 POS',pub:'공개 바코드 일치',kr:'식약처와 연결',krboth:'식약처 ∩ 카탈로그 ∩ POS',kronlycat:'식약처 ∩ 카탈로그만',kronlypos:'식약처 ∩ POS만',many:'복수 품목보고번호',off:'OFF 발췌본과 연결',unlinked:'공개 바코드 미연결',cat:'카탈로그',pos:'POS 등록',both:'카탈로그 ∩ POS',notpos:'카탈로그 중 POS 없음',notcat:'POS 중 카탈로그 없음',three:'세 자료 공통',std:'일반 연결',pad:'앞자리 0 보정 연결',conflict:'중복 번호 연결',sold:'순판매 양수',soldcat:'순판매 ∩ 카탈로그'}
+let filtered=[],sales=null
+const totalSold=()=>sales?sales.net.size:null
+function isSold(x){return !!sales&&x.ps.some(p=>sales.net.has(p.code))}
+function inSet(x,f){switch(f){case'pub':return x.F;case'cat':return x.C;case'pos':return x.P;case'both':return x.C&&x.P;case'notpos':return x.C&&!x.P;case'notcat':return x.P&&!x.C;case'kr':return x.K;case'krboth':return x.K&&x.C&&x.P;case'kronlypos':return x.K&&x.P&&!x.C;case'kronlycat':return x.K&&x.C&&!x.P;case'many':return x.nr>1;case'off':return x.O;case'unlinked':return !x.F;case'three':return x.C&&x.P&&x.F;case'pad':case'conflict':case'std':return x.C&&x.P&&x.t===f;case'sold':return isSold(x);case'soldcat':return isSold(x)&&x.C;default:return true}}
+function dfilter(f='all',query='',src=''){Object.assign(ds,{f,src,q:query,p:0,i:-1});go(4)}
+function bands(items,n){return '<div class="strip">'+items.map(([l,v,f,c])=>'<i style="width:'+v*100/n+'%;background:'+c+'"></i>').join('')+'</div><div class="flex lgnd wrapline">'+items.map(([l,v,f,c])=>'<button style="--t:'+c+'" onclick="dfilter(\''+f+'\')">'+l+' <b>'+num(v)+'</b></button>').join('')+'</div>'}
+function database(){
+ $('main').innerHTML='<div class="dash">'+title('통합 상품 DB','공개 바코드 268,279개 중 2,620개가 왕·장터 카탈로그 또는 오마트 POS와 연결됩니다.',krActions())+
+ (sales?'<div class="panel salebanner row wrapline"><div>'+tag(sales.mock?'모의 판매 · 실제 실적 아님':'불러온 거래 CSV',sales.mock?'orange':'green')+' &nbsp; '+sales.start+' ~ '+sales.end+' · 매칭 '+num(sales.matches)+'행 · 미등록 '+num(sales.missing)+'행 · 오류 '+num(sales.errors)+'행</div><div class="flex">'+btn('카탈로그 포함 '+master.filter(x=>inSet(x,'soldcat')).length+'개',"dfilter('soldcat')",'mini')+btn('기간 변경','openSales()','mini')+btn('연결 해제','sales=null;dfilter()','mini')+'</div></div>':'')+
+ krMetrics()+krStats()+
+ '<div class="layout"><section class="panel"><div class="filters"><label class="search">'+icon(4,18)+'<input type="search" value="'+e(ds.q)+'" oninput="ds.q=this.value;ds.p=0;ds.i=-1;dList()" placeholder="상품명, 바코드, 품번, 브랜드 검색" aria-label="통합 검색"></label><select id="scope" aria-label="포함 범위" onchange="ds.f=this.value;ds.p=0;ds.i=-1;dList()">'+Object.entries(df).filter(([k])=>sales||!k.startsWith('sold')).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('')+'</select><select aria-label="데이터 출처" id="src" onchange="ds.src=this.value;ds.p=0;ds.i=-1;dList()"><option value="">출처 전체</option>'+krSelect()+'</select></div>'+
+ '<div class="row hint wrapline">'+krQuick()+btn(icon(5,14)+' 목록 CSV','downloadDB()')+'</div><div id="dbRows"></div></section><aside class="panel detail" id="dbDetail"></aside></div>'+
+ '<p class="small block">식약처+는 식약처와 OFF 발췌본에 모두 연결된 번호입니다. 표준 번호는 14자리로 맞추며, 미확인 번호는 출처별로 구분합니다. 연결 결과는 검수 후보입니다.</p><div class="small space">Contiene información de Open Food Facts, disponible bajo la Open Database License (ODbL). · 식품안전나라 · 관세청 UNI-PASS</div><dialog id="dModal"></dialog></div>'
+ $('scope').value=ds.f;$('src').value=ds.src;dList()
+}
+function dList(){
+ const words=ds.q.trim().split(/\s+/).map(searchKey),src=ds.src
+ filtered=sorted.filter(x=>inSet(x,ds.f)&&(!src||(['w','c'].includes(src)?x.cat.some(r=>r.id.startsWith(src)):src==='kr'?x.K:x.ref.some(r=>r[0]===+src)))&&words.every(w=>x.hay.includes(w)||x.cat.some(r=>searchKey(spanish(r)).includes(w))))
+ const last=Math.max(0,Math.ceil(filtered.length/ds.per)-1);ds.p=Math.max(0,Math.min(last,ds.p));const group=filtered.slice(ds.p*ds.per,(ds.p+1)*ds.per)
+ if(!group.some(x=>x.i===ds.i))ds.i=group[0]?.i??-1
+ const dash='<span class="ghost">—</span>'
+ $('dbRows').innerHTML='<div class="drow head"><div>상품 / 바코드</div><div>공개 DB</div><div>카탈로그</div><div>POS 등록</div><div>순판매</div></div>'+group.map(x=>'<div class="drow item '+(x.i===ds.i?'active':'')+'" onclick="inspectGroup('+x.i+')"><button class="product">'+(x.C?pic(x.cat[0]):'<div class="pic ghost">'+icon(x.F?2:0,18)+'</div>')+'<div class="grow"><b>'+e(x.title)+'</b><small class="dashcode">'+e(x.bc)+(x.t==='conflict'?' · 중복':x.t==='pad'?' · 0 보정':'')+'</small></div></button><div>'+flagRef(x)+'</div><div>'+(x.C?tag(names[x.cat[0].v]+(x.cat.length>1?' ×'+x.cat.length:''),'blue'):dash)+'</div><div>'+(x.P?tag('등록','green'):dash)+'</div><div>'+(isSold(x)?'<b>'+num(sales.net.get(x.ps[0].code))+'</b>':dash)+'</div></div>').join('')+
+ (!group.length?'<div class="empty">검색된 상품이 없습니다. '+btn('전체 보기','dfilter()','mini')+'</div>':'')+'<div class="row pager wrapline"><span class="muted">총 <b>'+num(filtered.length)+'</b>개 키</span><div class="flex">'+btn('이전','dPage(ds.p-1)','mini',!ds.p)+'<input type="number" min="1" max="'+(last+1)+'" aria-label="페이지" value="'+(ds.p+1)+'" onchange="dPage(Math.floor(+this.value)-1)"> / '+num(last+1)+' '+btn('다음','dPage(ds.p+1)','mini',ds.p===last)+'</div></div>'
+ document.querySelectorAll('.dash .metric').forEach((el,i)=>el.classList.toggle('on',['','','cat','pos','sold'][i]===ds.f&&!src&&!ds.q));dDetail()
+}
+function dPage(n){ds.p=n;dList();document.querySelector('.filters').scrollIntoView({block:'start'})}
+function inspectGroup(i){ds.i=i;dList();$('dbDetail').classList.add('open');$('dbDetail').scrollTop=0}
+function externalLink(r){return r[7]||origins[r[0]]}
+function dDetail(){
+ const x=master[ds.i];if(!x){$('dbDetail').innerHTML='<div class="empty">조회할 품목을 선택하세요.</div>';return}
+ const p=x.ps[0],r=x.cat[0]
+ $('dbDetail').innerHTML='<div class="row"><h3>출처별 상세</h3><div class="flex">'+tag(slabels[x.t],x.t==='std'?'green':'orange')+btn('닫기',"$('dbDetail').classList.remove('open')",'mobile mini')+'</div></div><div class="block flex">'+(r?pic(r,true):'')+'<div class="grow"><h2>'+e(x.title)+'</h2><div class="code">'+e(x.bc)+'</div><div class="muted">'+e(r?.spec||x.ref[0]?.[4])+'</div></div></div>'+
+ (x.t!=='std'?'<div class="inset warn">'+({pad:'11자리 번호 앞에 0을 보완했습니다. 실물 확인이 필요합니다.',conflict:'같은 번호에 여러 원본이 연결됩니다. 개별 상품을 대조하세요.',local:'표준 바코드를 확인할 수 없어 출처별로 분리했습니다.'})[x.t]+'</div>':'')+
+ '<section class="dsource"><div class="row"><h3>오마트 POS</h3>'+tag(p?'등록':'미연결',p?'green':'')+'</div>'+(p?'<p>'+e(p.name)+'</p><div class="code">'+e(p.code)+'</div><div class="row space"><small>시험 판매가 · MXN</small><b class="price">MX$ '+e(p.price)+'</b></div><div class="row space"><small>'+(sales?.mock?'모의 순판매':'기간 순판매')+'</small><b>'+(sales?sales.net.has(p.code)?num(sales.net.get(p.code)):'양수 내역 없음':'내역 미연결')+'</b></div>':'<p class="muted">일치하는 POS 코드를 찾지 못했습니다.</p>')+'</section>'+
+ '<section class="dsource"><h3>공급사 카탈로그</h3>'+(x.cat.map(a=>'<div class="space">'+tag(names[a.v]+' / '+a.sku,'blue')+' <small>'+a.pages.join(', ')+'쪽</small><p>'+e(name(a))+'</p><div class="muted">'+e(a.en)+' · '+e(a.spec)+' · 입수 '+e(a.pack||'?')+'</div>'+btn('상품 검수 및 발주 →',"openRow('"+a.id+"')",'mini sub space')+'</div>').join('')||'<p class="muted">두 카탈로그에 일치하는 번호가 없습니다.</p>')+'</section>'+
+ '<section class="dsource"><h3>공개 DB</h3>'+detailRefs(x)+'</section>'+
+ btn('한국 관세청 품목분류 찾기',"openHS(true)",'mini space')
+}
+function downloadDB(){csv('OMART-Master',[['대조키','표시명','검수','공개DB','공개 상품명','식약처 품목보고번호','제조보고 대조명','업체 및 품번','POS 코드','POS 명칭','POS 시험판매가 MXN',sales?.mock?'모의 순판매':'순판매 양수','출처 URL','공개자료 이용조건'],...filtered.map(x=>[x.k,x.title,slabels[x.t],x.ref.map(r=>srcNames[r[0]]).join(' / '),x.ref.map(r=>r[2]).join(' / '),[...new Set(x.ref.map(r=>r[8]).filter(Boolean))].join(' / '),[...new Set(x.ref.map(r=>r[9]).filter(Boolean))].join(' / '),x.cat.map(r=>names[r.v]+' '+r.sku).join(' / '),x.ps[0]?.code,x.ps[0]?.name,x.ps[0]?.price,sales?.net.get(x.ps[0]?.code),x.ref.map(externalLink).join(' '),x.ref.some(r=>[0,3,4].includes(r[0]))?'Open Food Facts · ODbL 1.0 · DbCL 1.0':''])])}
+function modal(t,body){const d=$('dModal');d.innerHTML='<div class="row"><h2>'+t+'</h2>'+btn('닫기',"$('dModal').close()",'mini')+'</div>'+body;if(!d.open)d.showModal()}
+function openHS(useName=false){
+ const w=useName?master[ds.i]?.title||'':'',term=['라면','간장','고추장','냉면','케첩','된장','당면','커피','마요네스','두부','국수','맥주','식혜','쌀과자','비스킷','케이크','쿠키'].find(a=>w.includes(a))||''
+ modal('관세청 품목분류 · 105개','<p class="muted">한국 관세청 UNI-PASS 2026년 HSK 발췌입니다. 분류는 상품 수에 포함하지 않으며 검색 결과는 품목별 확정 세번이 아닙니다.</p><input type="search" class="full" id="hsq" aria-label="분류 검색" placeholder="라면, 고추장, 1902 등" oninput="hsList(this.value)" value="'+term+'"><div class="flex space wrapline">'+['라면','간장','커피','전체'].map(t=>btn(t,"hsList($('hsq').value='"+(t==='전체'?'':t)+"')",'mini')).join('')+'</div><div id="hstable"></div>');hsList(term)
+}
+function hsList(t){const list=Object.entries(hsk).filter(([k,[n]])=>searchKey(k+n).includes(searchKey(t))).sort();$('hstable').innerHTML='<p class="small">'+list.length+'개 분류</p><table>'+list.map(([k,[n,l]])=>'<tr><td class="code">'+k+'</td><td>'+e(n)+'</td><td><a target="_blank" rel="noopener" href="'+e(l)+'">원문 ↗</a></td></tr>').join('')+'</table>'}
+const pmap=new Map(P.map(p=>[p.code,p])),pgtin=new Map(master.filter(x=>x.P&&x.ps.length===1&&!x.k.includes(':')).map(x=>[x.k,x.ps[0].code]))
+function openSales(){
+ modal('판매 내역 연결','<p>취소 거래를 제외하고 반품은 음수로 넣어 주세요. 선택한 기간에 순수량이 양수인 POS 코드만 셉니다.</p><div class="inset"><b>UTF-8 CSV 열 순서</b><div class="code">date,barcode,qty</div><p class="small">날짜는 YYYY-MM-DD, 번호는 POS 코드 또는 바코드, 수량은 숫자입니다. 고객 정보는 필요 없습니다. 새 파일은 이전 내역을 대체하며, 새로고침하면 사라집니다.</p>'+btn('빈 양식 CSV',"csv('OMART-Sales',[['date','barcode','qty']])",'mini')+' '+btn('모의 거래 5행으로 체험','sampleSales()','mini')+'</div><input type="file" class="inputfile" accept=".csv,.tsv,.txt" onchange="loadSales(this.files[0])" aria-label="판매 CSV"><div id="saleMsg" aria-live="polite"></div>'+
+ (sales?'<p>'+tag(sales.mock?'모의 판매':'업로드 자료',sales.mock?'orange':'green')+' '+sales.min+' ~ '+sales.max+' · 유효 거래 '+num(sales.rows.length)+'행</p><div class="saleGrid"><label>시작일<input type="date" id="from" min="'+sales.min+'" max="'+sales.max+'" value="'+sales.start+'"></label><label>종료일<input type="date" id="to" min="'+sales.min+'" max="'+sales.max+'" value="'+sales.end+'"></label></div><div class="block">'+btn('기간 적용','applyDates()','primary full')+'</div>':''))
+}
+function parseLine(line,sep){let out=[''],quoted=false;for(let i=0;i<line.length;i++){let c=line[i];if(c==='"'){if(quoted&&line[i+1]==='"'){out[out.length-1]+='"';i++}else quoted=!quoted}else if(!quoted&&c===sep)out.push('');else out[out.length-1]+=c}return quoted?[]:out.map(t=>t.trim())}
+function readSales(text,mock=false){
+ const lines=text.replace(/^\uFEFF/,'').split(/\r\n|\n|\r/).filter(t=>t.trim());if(lines.length<2)throw Error('헤더와 거래 행이 필요합니다.')
+ const sep=lines[0].includes('\t')?'\t':lines[0].includes(';')?';':',',header=parseLine(lines.shift(),sep).map(x=>x.toLowerCase()),ix=[['date','날짜','판매일','fecha'],['barcode','code','pos_code','바코드','상품코드','codigo','código'],['qty','net_qty','quantity','수량','순수량','cantidad']].map(a=>header.findIndex(n=>a.includes(n)))
+ if(ix.includes(-1))throw Error('필수 열 date, barcode, qty를 확인해 주세요.')
+ let rows=[],errors=0,min='9999-12-31',max='0000-01-01'
+ for(const line of lines){
+ const arr=parseLine(line,sep),[d,v,u]=ix.map(i=>arr[i]||'')
+ if(arr.length!==header.length||!/^\d{4}-\d\d-\d\d$/.test(d)||!Number.isFinite(Date.parse(d))||new Date(d).toISOString().slice(0,10)!==d||!v||!/^[-+]?\d+(\.\d{1,6})?$/.test(u)||Math.abs(+u)>10000000){errors++;continue}
+ const code=pmap.has(v)?v:/^\d{12,14}$/.test(v)?pgtin.get(v.padStart(14,'0')):null
+ rows.push([d,code||null,Math.round(Number(u)*1000000)]);if(d<min)min=d;if(d>max)max=d
+ }
+ if(!rows.length)throw Error('처리 가능한 거래가 없습니다. 코드와 날짜, 수량을 확인해 주세요.')
+ return {rows,errors,mock,min,max}
+}
+function period(report,start,end){
+ const n=new Map();let missing=0,matches=0
+ for(const [d,c,u] of report.rows)if(start<=d&&d<=end){if(!c){missing++;continue}matches++;n.set(c,(n.get(c)||0)+u)}
+ return {...report,start,end,matches,missing,net:new Map([...n].filter(([k,v])=>v>0).map(([k,v])=>[k,v/1000000]))}
+}
+function useSales(text,mock=false){let a=readSales(text,mock);sales=period(a,a.min,a.max);dfilter('sold')}
+function sampleSales(){useSales('date,barcode,qty\n2026-12-01,8801117983208,4\n2026-12-01,8801117784508,2\n2026-12-02,8801117784508,-2\n2026-12-02,857978007070,5\n2026-12-03,8801117983208,-1',true)}
+async function loadSales(file){if(!file)return;try{if(file.size>20000000)throw Error('20MB 이하 CSV를 사용하세요.');useSales(await file.text())}catch(err){$('saleMsg').textContent=err.message}}
+function applyDates(){let a=$('from').value,b=$('to').value;if(!a||!b||a>b||a<sales.min||b>sales.max){$('saleMsg').textContent='파일 안의 기간을 선택하세요.';return}sales=period(sales,a,b);dfilter('sold')}
+const offerGroup=new Map(master.flatMap(x=>x.cat.map(a=>[a.id,x])))
+function directGroup(i){
+ const x=master[i]; if(!x)return;
+ Object.assign(ds,{f:'all',src:'',q:x.k,p:0,i})
+ go(4);inspectGroup(i)
+}
+function refIntro(r) {
+ const x=offerGroup.get(r.id); if(!x||!x.F)return ''
+ return '<div class="inset"><div class="row"><h3>공개 자료 대조</h3>'+btn('출처 비교 ↗','directGroup('+x.i+')','mini')+'</div><p>'+e(x.ref.find(a=>a[2])?.[2]||'상품명 미기재')+'</p><div class="small">'+e([...new Set(x.ref.map(a=>srcNames[a[0]]))].join(' · '))+'</div>'+(x.nr>1?tag('보고번호 '+x.nr+'개 · 검수 필요','orange'):'')+'</div>'
+}
+function detailRefs(x){
+ if(!x.F)return '<p class="muted">공개 자료에서 일치하는 바코드를 찾지 못했습니다.</p>'
+ return (x.nr>1?'<div class="inset warn">같은 바코드에 품목보고번호 '+x.nr+'개가 연결됩니다. 제조사와 규격을 확인하세요.</div>':'') +x.ref.map(a=>{
+ const linked=a[8]&&a[17], flags=a[0]===4?prettyFlags(a[16]):''
+ return '<article class="refCard"><div class="row">'+tag(srcNames[a[0]],'purple')+'<a target="_blank" rel="noopener noreferrer" href="'+e(externalLink(a))+'">출처 ↗</a></div><p><b>'+e(a[2]||'표시명 없음')+'</b></p><div class="muted">'+e([a[3],a[4],a[5]].filter(x=>x&&x!=='undefined').join(' · '))+'</div><div class="code">'+e(a[1])+'</div>'+
+ (a[6]?'<small>'+(a[0]===1?'생산 중단일 ':'자료 수정일 ')+e(a[6])+'</small>':'')+
+ (a[8]?'<div class="prNo"><div class="small">품목보고번호</div><div class="code">'+e(a[8])+'</div>'+
+ (linked?'<p>'+e(a[9])+'</p><small>'+e(a[10])+' · '+e(a[11])+'</small><div>'+btn('제조보고 보기 ↗','openArchive(5,'+JSON.stringify(a[8])+',true)','mini space')+'</div>':'<small>I1250 제조보고 자료에 동일 번호 없음</small>')+'</div>':'')+
+ (a[0]===4?'<div class="small space">'+e(flags)+'</div>'+[['한국어',a[15]],['영어',a[13]],['스페인어',a[14]]].filter(v=>v[1]&&v[1]!==a[2]).map(v=>'<p><small>'+v[0]+'</small> '+e(v[1])+'</p>').join(''):'')+'</article>'
+ }).join('')
+}
+function prettyFlags(s){
+ const labels={kr:'한국 유통 태그',mx:'멕시코 유통 태그',ko:'한국어 태그',origin_kr:'한국 원산지·제조지 태그',prefix880:'880 접두어',hangul:'한글 포함',catalog_pos:'로컬 번호 후보'}
+ return (s||'').split('|').map(k=>labels[k]).filter(Boolean).join(' · ')
+}
+function krMetrics(){
+ const card=(label,numval,sub,color,action,active=false)=>'<button class="metric '+(active?'on':'')+'" style="--mc:'+color+'" onclick="'+e(action)+'"><small>'+label+'</small><strong>'+numval+'</strong><span>'+sub+'</span></button>'
+ return '<section class="metrics">'+
+ card('식품안전나라','1,092,824','품목제조보고 · I1250','#7354ce','openArchive(5)')+
+ card('Open Food Facts','35,480','488만 행 중 관련 자료 추출','#077c8a','openArchive(4)')+
+ card('공급사 카탈로그','2,836','왕·장터 2,847품번의 대조 키','#3571e6',"dfilter('cat')",ds.f==='cat')+
+ card('오마트 POS','2,559','등록 상품 · 2026.10.28','#0a9386',"dfilter('pos')",ds.f==='pos')+
+ card(sales?.mock?'모의 순판매':'실판매 품목',sales?num(totalSold()):'미확인',sales?'기간 순수량이 양수인 코드':'판매 내역 CSV 연결','#eb962c',sales?"dfilter('sold')":'openSales()',ds.f==='sold')+'</section>'
+}
+function krStats(){
+ return '<div class="panel dBar"><section><div class="row"><span class="stripTitle">POS 등록 중 카탈로그와 연결</span><strong class="highlight">448 / 2,559 · 17.5%</strong></div>'+bands([['일반',298,'std','#215fdb'],['0 보정',147,'pad','#eca036'],['중복',3,'conflict','#c85a43'],['미연결',2111,'notcat','#bac9dc']],2559)+'</section><section><div class="row"><span class="stripTitle">식약처 바코드와 연결</span><strong style="color:#6948ab">767개 코드</strong></div>'+bands([['카탈로그만',333,'kronlycat','#7150c1'],['양쪽 공통',68,'krboth','#08a48e'],['POS만',366,'kronlypos','#4083dd']],767)+'</section></div>'
+}
+function krQuick(){
+ return '<div class="flex wrapline">'+btn('전체 4,947','dfilter()')+btn('공개 자료 연결 2,620',"dfilter('pub')")+btn('세 자료 공통 334',"dfilter('three')")+btn('식약처 공통 68',"dfilter('krboth')")+btn('복수 보고번호 210',"dfilter('many')")+'</div>'
+}
+function krSelect(){
+ return '<option value="w">왕</option><option value="c">장터</option><option value="kr">식품안전나라 전체</option>'+[1,2,4,0,3].map(i=>'<option value="'+i+'">'+srcNames[i]+'</option>').join('')
+}
+function krActions(){
+ return '<div class="flex wrapline">'+btn('공개 원본 검색','openArchive(5)','mini sub')+btn('관세청 분류 105','openHS()','mini')+btn('판매 내역 연결','openSales()','primary mini')+'</div>'
+}
+function flagRef(x){
+ return x.K?tag(x.O?'식약처+':'식약처','purple'):x.F?tag('OFF','purple'):'<span class="ghost">—</span>'
+}
+function archiveThread(){
+ let current=-1,chunks=[],total=0,seq=0,cache=[],prev=null
+ const clean=t=>t.normalize('NFC').replace(/[ ._()#-]/g,'').toLowerCase()
+ self.onmessage=async({data:z})=>{
+  const s=++seq
+  try{
+   if(z.parts){
+    chunks=[];current=-1;total=0;cache=[];prev=null
+    if(typeof DecompressionStream==='undefined')throw Error('최신 Chrome 또는 Safari로 열어 주세요.')
+    for(let idx=0;idx<z.parts.length;idx++){
+     const part=z.parts[idx],bytes=Uint8Array.from(atob(part),a=>a.charCodeAt(0))
+     const txt=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text()
+     if(seq!==s)return
+     const orig=txt.split('\n')
+     chunks.push({orig,index:clean(txt).split('\n')});total+=orig.length
+     self.postMessage({n:z.n,load:total})
+    }
+    if(total!==z.expected)throw Error('원본 행 수를 확인할 수 없습니다.')
+    current=z.src
+   }
+   if(current!==z.src)return
+   const tk=z.q.trim().split(/\s+/).map(clean).filter(Boolean),len=14,tag=JSON.stringify([tk,z.exact])
+   if(prev!==tag){
+    cache=[]
+    if(tk.length)for(let i=0;i<chunks.length;i++){
+     const rows=chunks[i].index,hits=[]
+     for(let j=0;j<rows.length;j++){
+      const r=rows[j]
+      if(z.exact?(r.includes(tk[0])&&r.split('\t')[3]===tk[0]):tk.every(w=>r.includes(w)))hits.push(j)
+     }
+     cache.push(hits)
+    }
+    prev=tag
+   }
+   const found=cache.length?cache.reduce((a,b)=>a+b.length,0):total
+   let page=Math.max(0,Math.min(z.p,Math.ceil(found/len)-1)),start=page*len,result=[]
+   for(let i=0;i<chunks.length&&result.length<len;i++){
+    let size=cache.length?cache[i].length:chunks[i].orig.length
+    if(start>=size){start-=size;continue}
+    for(let j=start;j<size&&result.length<len;j++)result.push(chunks[i].orig[cache.length?cache[i][j]:j].split('\t'))
+    start=0
+   }
+   self.postMessage({n:z.n,found,page,result})
+  }catch(error){self.postMessage({n:z.n,error:error.message||'자료를 읽지 못했습니다.'})}
+ }
+}
+const aNums=[24212,259904,53246,17,35480,1092824],aNames=['OFF 멕시코 · 이전 자료','바코드연계제품정보','유통바코드','FoodDB · 이전 자료','Open Food Facts','식품 품목제조보고'],aTitle=['OFF-MX','C005','I2570','FoodDB','OFF','I1250']
+const aNote=['기존 멕시코 자료에 포함된 OFF 행입니다. 최신 추출본과 중복될 수 있습니다.','같은 품목보고번호에 여러 바코드가 있을 수 있습니다. 생산 중단일도 함께 확인하세요.','제품명과 분류명, 회사명은 등록 자료 기준입니다.','이전 공개 데이터 견본입니다.','전체 4,881,049행 중 한국 관련 단서, 멕시코 유통 태그 또는 오마트 번호 후보가 있는 행입니다. 880은 원산지를 확정하지 않습니다.','제조보고번호별 1행입니다. 바코드는 C005와 I2570에서 확인할 수 있습니다.']
+let aw=null, loaded=-1, waiting=-1, serial=0, arc={src:5,q:'',p:0,exact:false}, aTimer
+function openArchive(src=5,q='',exact=false){arc={src,q:String(q),p:0,exact};go(5)}
+function archive(){
+ const k=arc.src
+ $('main').innerHTML='<div class="dash archive">'+title('공개 원본 검색','식약처 전체 1,405,974행과 Open Food Facts 발췌 자료의 주요 열을 검색합니다. 식약처 원본의 모든 열은 SQLite에 보존했습니다.',btn('← 상품 대조로 돌아가기','go(4)','mini'))+
+ '<section class="arcCards">'+[5,1,2,4].map(i=>'<button class="arcCard '+(i===k?'on':'')+'" onclick="openArchive('+i+')"><small>'+aTitle[i]+'</small><b>'+aNames[i]+'</b><strong>'+num(aNums[i])+'<small> 행</small></strong></button>').join('')+'</section>'+
+ '<section class="panel"><div class="filters"><label class="search">'+icon(4,18)+'<input id="arcInput" type="search" aria-label="공개 원본 검색" placeholder="제품명, 제조사, 품목보고번호, 바코드 검색" value="'+e(arc.q)+'" oninput="arcText(this.value)"></label><select aria-label="공개 데이터셋" onchange="openArchive(+this.value)">'+[5,1,2,4,0,3].map(i=>'<option value="'+i+'" '+(i===k?'selected':'')+'>'+e(aNames[i])+' · '+aTitle[i]+'</option>').join('')+'</select>'+btn('초기화','openArchive('+k+')','mini')+'</div>'+
+ '<div class="row hint wrapline"><span class="muted">'+aNote[k]+'</span><div class="flex">'+(arc.exact?tag('보고번호 정확히 일치','green'):'')+['신라면','불닭','고추장'].map(n=>btn(n,'openArchive('+k+','+JSON.stringify(n)+')')).join('')+'</div></div><div id="arcRows" aria-live="polite"></div></section><p class="muted space">출처 · '+(k===5||k===1||k===2?'식품의약품안전처 식품안전나라':'Open Food Facts · ODbL 1.0 · DbCL 1.0')+' &nbsp; <a href="'+e(origins[k])+'" target="_blank" rel="noopener">원문 ↗</a></p></div>'
+ runArc()
+}
+function arcText(v){arc.q=v;arc.exact=false;arc.p=0;clearTimeout(aTimer);aTimer=setTimeout(runArc,190)}
+function arcPage(p){arc.p=Math.floor(+p)||0;runArc();document.querySelector('.filters')?.scrollIntoView({block:'start'})}
+function runArc(){
+ if(tab!==5)return
+ const k=arc.src,box=$('arcRows')
+ clearTimeout(aTimer)
+ if(!aw){
+  const url=URL.createObjectURL(new Blob(['('+archiveThread.toString()+')()'],{type:'text/javascript'}))
+  aw=new Worker(url);URL.revokeObjectURL(url)
+  aw.onerror=()=>{waiting=loaded=-1;if($('arcRows'))$('arcRows').innerHTML='<p class="empty">자료를 열 수 없습니다. 데스크톱 Chrome에서 다시 시도하세요.</p>'}
+  aw.onmessage=({data:r})=>{
+   if(r.n!==serial)return
+   if(r.error){loaded=waiting=-1;if($('arcRows'))$('arcRows').textContent=r.error;return}
+   if(r.load){if($('arcRows'))$('arcRows').innerHTML='<div class="empty">검색 준비 중 · '+num(r.load)+' / '+num(aNums[waiting])+'행</div>';return}
+   if(waiting>=0){loaded=waiting;waiting=-1}
+   if(tab!==5)return
+   if(rerun){rerun=false;runArc();return}
+   arc.p=r.page;renderArc(r)
+  }
+ }
+ if(waiting===k){rerun=true;return}
+ const transfer=loaded!==k||waiting!==-1
+ if(transfer){waiting=k;loaded=-1;box.innerHTML='<div class="empty">오프라인 원본을 여는 중입니다…</div>'}
+ rerun=false
+ aw.postMessage({...arc,n:++serial,expected:aNums[k],parts:transfer?Array.from(document.querySelectorAll('.arc'+k),n=>n.textContent):null})
+}
+let rerun=false
+function renderArc({found,page,result}){
+ const k=arc.src,last=Math.max(0,Math.ceil(found/14)-1),mf=[1,2,5].includes(k)
+ const jump=(src,label,term,exact=false)=>btn(label,'openArchive('+src+','+JSON.stringify(term)+','+exact+')','mini')
+ const pager='<div class="row pager wrapline"><b>검색 결과 '+num(found)+'행</b><div class="flex">'+btn('이전','arcPage('+(page-1)+')','mini',page===0)+'<input aria-label="원본 페이지" type="number" min="1" max="'+(last+1)+'" value="'+(page+1)+'" onchange="arcPage(+this.value-1)"> / '+num(last+1)+' '+btn('다음','arcPage('+(page+1)+')','mini',page>=last)+'</div></div>'
+ const hdr='<div class="arcRow head"><span>제품명 · 업체</span><span>바코드 / 품목보고번호</span><span>분류 · '+(mf?'자료 기준':'표기 정보')+'</span><span>연관 자료 조회</span></div>'
+ $('arcRows').innerHTML=pager+hdr+result.map(r=>{
+ const [nm,company,bar,report,category,date,info,ext,gid]=r
+ const actions=(gid!==''?btn('매장 대조 ↗','directGroup('+Number(gid)+')','mini sub'):'')+(k===5?jump(1,'C005',report,true)+jump(2,'I2570',report,true):report?jump(5,'제조보고',report,true):'')
+ const sub=k===5?'최종 수정 '+date+' · 생산 종료 '+info:k===1?(date?'생산 중단일 '+date:'중단일 미기재'):k===2?'수정일 '+date:k===4?prettyFlags(ext):date
+ const more=k===4?[...new Set([r[9],r[10],r[11],r[12]])].filter(t=>t&&t!==nm).join(' · '):''
+ return '<div class="arcRow"><div><b>'+e(nm||'제품명 미기재')+'</b><small>'+e(company||'업체 미기재')+'</small>'+(more?'<small>'+e(more)+'</small>':'')+'</div><div class="code">'+(bar?'<div>바코드 '+e(bar)+'</div>':'')+(report?'<div>보고 '+e(report)+'</div>':'')+(k===5?'<small>인허가 '+e(ext)+'</small>':'')+'</div><div>'+e([category,k!==5?info:''].filter(x=>x&&x!=='undefined').join(' · ')||'—')+'<small>'+e(sub)+'</small></div><div class="flex wrapline">'+(actions||'<span class="small">직접 연결 없음</span>')+'</div></div>'
+ }).join('')+(result.length?'':'<div class="empty">조건에 맞는 원본이 없습니다. '+btn('전체 보기','openArchive('+k+')','mini')+'</div>')+(result.length>6?pager:'')
+}
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape')$('dbDetail')?.classList.remove('open')})
+
+go(4)
+
+</script><script src="archive-01.js"></script>
+<script src="archive-02.js"></script>
+<script src="archive-03.js"></script>
+<script src="archive-04.js"></script>
+<script src="archive-05.js"></script>
+
+</body></html>
